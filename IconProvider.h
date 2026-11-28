@@ -4,6 +4,7 @@
 
 #pragma once
 #include <QFileIconProvider>
+#include <QFileInfo>
 #include <QMimeDatabase>
 
 class IconProvider : public QFileIconProvider
